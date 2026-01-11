@@ -32,7 +32,6 @@ public class Method21 {
 
 class Hexa{
 
-
     public Hexa(int get){
         for (int con=1;con<=get;con++){
             System.out.println(Integer.toHexString(con).toUpperCase());
